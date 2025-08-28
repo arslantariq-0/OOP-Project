@@ -1,0 +1,14 @@
+1|C++ Programming|5
+2|Data Structures|4
+3|Algorithms|2
+4|Operating Systems|3
+5|Computer Networks|6
+6|Database Systems|5
+7|Artificial Intelligence|1
+8|Machine Learning|2
+9|Software Engineering|4
+10|Object Oriented Programming|3
+11|Learn HTML|2
+12|Learn Python|1
+13|CSS in 3 Hours|2
+14|JS in 5 days|2
